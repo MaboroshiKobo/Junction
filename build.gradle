@@ -35,12 +35,12 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.+")
+    compileOnly("io.papermc.paper:paper-api:26.4.build.+")
     compileOnly("de.exlll:configlib-paper:4.8.1")
     implementation("org.bstats:bstats-bukkit:3.2.1")
     compileOnly("org.geysermc.geyser:api:2.11.3-SNAPSHOT")
     compileOnly("org.geysermc.floodgate:api:2.2.5-SNAPSHOT")
-    compileOnly("net.milkbowl.vault:VaultUnlockedAPI:2.20")
+    compileOnly("net.milkbowl.vault:VaultUnlockedAPI:2.21")
     compileOnly("com.github.MilkBowl:VaultAPI:1.7.1")
     compileOnly("net.luckperms:api:5.5")
     compileOnly("me.clip:placeholderapi:2.12.3")
