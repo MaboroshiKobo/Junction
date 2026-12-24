@@ -43,9 +43,9 @@ public final class Junction extends JavaPlugin {
         Metrics metrics = new Metrics(this, 28238);
         getServer().getPluginManager().registerEvents(new PlayerJoinListener(this), this);
         getServer().getPluginManager().registerEvents(new PlayerQuitListener(this), this);
+        JunctionCommand junctionCommand = new JunctionCommand(this);
         this.getLifecycleManager().registerEventHandler(LifecycleEvents.COMMANDS, event -> {
-            JunctionCommand junctionCommand = new JunctionCommand(this);
-            event.registrar().register(junctionCommand.createCommand("junction"), "Main Junction command");
+            event.registrar().register(junctionCommand.buildNode(), "Main Junction command");
         });
     }
 
